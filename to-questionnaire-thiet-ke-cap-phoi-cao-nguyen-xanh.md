@@ -2,8 +2,8 @@
 
 **Mục đích:** Tìm hiểu cách Quý công ty thiết kế cấp phối bê tông và những dữ liệu thí nghiệm hiện đang lưu giữ. Từ đó, chúng tôi đánh giá xem có thể xây dựng một mô hình dự báo cường độ bê tông dựa trên chính vật liệu và kinh nghiệm sản xuất của Quý công ty hay không.
 
-**Người gửi:** [Tên của bạn]
 **Người nhận:** Ban lãnh đạo Công ty Cao Nguyên Xanh
+
 **Câu trả lời sẽ được dùng để:** Đánh giá tính khả thi của dự án, và nếu khả thi thì đề xuất cách phối hợp cùng phạm vi dữ liệu cần dùng. Câu trả lời chỉ được dùng cho mục đích này và không chia sẻ cho bên thứ ba.
 
 ## Bối cảnh
