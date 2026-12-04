@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# Bản zip gốc trùng với thư mục đã giải nén
+*.zip
+# Dữ liệu UCI đã giải nén: tải lại theo hướng dẫn trong README
+concrete+compressive+strength/
+concrete+slump+test/
+*.pdf# Tài liệu PDF tham khảo (bài báo, đồ án), không đưa lên repo
+*.pdf
